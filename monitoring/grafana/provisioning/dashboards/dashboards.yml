@@ -1,0 +1,16 @@
+# Auto-load any dashboard JSON found under /etc/grafana/dashboards.
+# docker-compose (Day 11) mounts monitoring/grafana/dashboards there.
+apiVersion: 1
+
+providers:
+  - name: "semantic-cache"
+    orgId: 1
+    folder: ""
+    type: file
+    disableDeletion: false
+    editable: true
+    updateIntervalSeconds: 10
+    allowUiUpdates: true
+    options:
+      path: /etc/grafana/dashboards
+      foldersFromFilesStructure: false

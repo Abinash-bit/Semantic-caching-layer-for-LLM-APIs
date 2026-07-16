@@ -1,0 +1,168 @@
+{
+  "config": {
+    "url": "http://localhost:8000",
+    "n": 2000,
+    "concurrency": 16,
+    "model": "gpt-4o-mini",
+    "max_tokens": 32,
+    "ratios": {
+      "repeat": 0.4,
+      "paraphrase": 0.3,
+      "unique": 0.3
+    },
+    "seed": 1234,
+    "run_id": "run2k"
+  },
+  "totals": {
+    "requests": 2000,
+    "hits": 1327,
+    "misses": 673,
+    "errors": 0,
+    "hit_rate": 0.6635,
+    "wall_seconds": 121.69,
+    "throughput_rps": 16.4
+  },
+  "hit_rate_by_type": {
+    "repeat": {
+      "requests": 800,
+      "hit_rate": 0.98
+    },
+    "paraphrase": {
+      "requests": 600,
+      "hit_rate": 0.9017
+    },
+    "unique": {
+      "requests": 600,
+      "hit_rate": 0.0033
+    }
+  },
+  "latency": {
+    "cached_hit": {
+      "count": 1327,
+      "p50_ms": 378.86,
+      "p95_ms": 578.27,
+      "p99_ms": 995.03,
+      "min_ms": 309.92,
+      "max_ms": 1404.87
+    },
+    "uncached_miss": {
+      "count": 673,
+      "p50_ms": 1944.01,
+      "p95_ms": 2788.34,
+      "p99_ms": 3418.68,
+      "min_ms": 1512.3,
+      "max_ms": 4702.9
+    }
+  },
+  "cost": {
+    "savings_usd_this_run": 0.031601,
+    "savings_usd_total": 0.032376
+  },
+  "cache_size": {
+    "before": 66,
+    "after": 739,
+    "added_this_run": 673
+  },
+  "hit_rate_convergence": [
+    {
+      "through_request": 100,
+      "bucket_hit_rate": 0.35,
+      "cumulative_hit_rate": 0.35
+    },
+    {
+      "through_request": 200,
+      "bucket_hit_rate": 0.61,
+      "cumulative_hit_rate": 0.48
+    },
+    {
+      "through_request": 300,
+      "bucket_hit_rate": 0.56,
+      "cumulative_hit_rate": 0.5067
+    },
+    {
+      "through_request": 400,
+      "bucket_hit_rate": 0.66,
+      "cumulative_hit_rate": 0.545
+    },
+    {
+      "through_request": 500,
+      "bucket_hit_rate": 0.72,
+      "cumulative_hit_rate": 0.58
+    },
+    {
+      "through_request": 600,
+      "bucket_hit_rate": 0.66,
+      "cumulative_hit_rate": 0.5933
+    },
+    {
+      "through_request": 700,
+      "bucket_hit_rate": 0.67,
+      "cumulative_hit_rate": 0.6043
+    },
+    {
+      "through_request": 800,
+      "bucket_hit_rate": 0.7,
+      "cumulative_hit_rate": 0.6162
+    },
+    {
+      "through_request": 900,
+      "bucket_hit_rate": 0.71,
+      "cumulative_hit_rate": 0.6267
+    },
+    {
+      "through_request": 1000,
+      "bucket_hit_rate": 0.76,
+      "cumulative_hit_rate": 0.64
+    },
+    {
+      "through_request": 1100,
+      "bucket_hit_rate": 0.71,
+      "cumulative_hit_rate": 0.6464
+    },
+    {
+      "through_request": 1200,
+      "bucket_hit_rate": 0.66,
+      "cumulative_hit_rate": 0.6475
+    },
+    {
+      "through_request": 1300,
+      "bucket_hit_rate": 0.7,
+      "cumulative_hit_rate": 0.6515
+    },
+    {
+      "through_request": 1400,
+      "bucket_hit_rate": 0.69,
+      "cumulative_hit_rate": 0.6543
+    },
+    {
+      "through_request": 1500,
+      "bucket_hit_rate": 0.62,
+      "cumulative_hit_rate": 0.652
+    },
+    {
+      "through_request": 1600,
+      "bucket_hit_rate": 0.69,
+      "cumulative_hit_rate": 0.6544
+    },
+    {
+      "through_request": 1700,
+      "bucket_hit_rate": 0.69,
+      "cumulative_hit_rate": 0.6565
+    },
+    {
+      "through_request": 1800,
+      "bucket_hit_rate": 0.77,
+      "cumulative_hit_rate": 0.6628
+    },
+    {
+      "through_request": 1900,
+      "bucket_hit_rate": 0.67,
+      "cumulative_hit_rate": 0.6632
+    },
+    {
+      "through_request": 2000,
+      "bucket_hit_rate": 0.67,
+      "cumulative_hit_rate": 0.6635
+    }
+  ]
+}
