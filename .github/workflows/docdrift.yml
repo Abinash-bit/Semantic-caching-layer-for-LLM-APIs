@@ -1,0 +1,17 @@
+name: DocDrift
+on: pull_request
+jobs:
+  docdrift:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: Abinash-bit/docdrift@v1
+        with:
+          llm-api-key: ${{ secrets.OPENAI_API_KEY }}
+          embedding-api-key: ${{ secrets.OPENAI_API_KEY }}
+          code-exclude: "tests/**,scripts/**"
+          mode: comment
