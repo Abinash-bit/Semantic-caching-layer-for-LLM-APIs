@@ -165,7 +165,7 @@ async def invalidate_tag(
     return {"scope": "tag", "tag": tag, "deleted": deleted}
 
 
-@app.post("/admin/invalidate/model/{model}")
+@app.delete("/admin/invalidate/model/{model}")
 async def invalidate_model(
     model: str,
     engine: CacheEngine = Depends(get_engine),
